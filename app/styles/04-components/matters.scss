@@ -1,0 +1,60 @@
+/* A single continuous canvas. Sections never restart or overlay the pattern. */
+.matters-theme {
+  background: #efb832 url('/matters/rehab-watercolor-pattern-v1.png') repeat center top / 610px auto;
+  color: #171717;
+  --color-primary: #171717;
+  --color-primary-reverse: #fff;
+}
+.matters-nav { display:flex; justify-content:center; flex-wrap:wrap; gap:10px 36px; padding:18px 20px; background:#fff; border-block:1px solid #17171722; }
+.matters-nav a { padding:7px 0; font-size:15px; border-bottom:1px solid transparent; }
+.matters-nav a:hover { border-color:currentColor; }
+.matters-page { max-width:1260px; margin:auto; padding:64px 36px 88px; }
+.matters-paper { background:#fff; padding:clamp(24px,4vw,56px); color:#171717; border:1px solid #17171722; }
+.matters-paper h1 { font-size:clamp(32px,4vw,64px); line-height:1.45; font-weight:500; margin:24px 0; }
+.matters-paper h2 { font-size:30px; margin-bottom:24px; }
+.matters-paper p { line-height:1.95; max-width:45ch; }
+.matters-kicker { font-size:12px; letter-spacing:.18em; direction:ltr; }
+.matters-hero { display:grid; grid-template-columns:1.25fr .75fr; align-items:center; gap:8%; }
+.matters-hero-art { margin:0; transform:rotate(-3deg); }
+.matters-hero-art img { display:block; width:100%; height:auto; }
+.matters-link { display:inline-block; margin-top:28px; border-bottom:1px solid; padding-bottom:9px; font-size:18px; }
+.matters-paths { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:88px; }
+.matters-path { display:block; background:#fff; padding:32px; border:1px solid #17171722; transition:transform .2s; }
+.matters-path:hover { transform:translateY(-5px); }
+.matters-path span { font-size:12px; }
+.matters-path h2 { font-size:36px; font-weight:500; margin:30px 0 18px; }
+.matters-path p { line-height:1.9; margin-bottom:28px; }
+.matters-path b { font-weight:400; border-bottom:1px solid; padding-bottom:7px; }
+.matters-title { width:fit-content; max-width:100%; margin-bottom:60px; }
+.matters-products { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:50px 36px; }
+.matters-art-products .s-product-card-entry { background:transparent; border:0; box-shadow:none; }
+.matters-art-products .s-product-card-content { display:none; }
+.matters-art-products .s-product-card-image { background:transparent; border:0; }
+.matters-art-products img { object-fit:contain; }
+.matters-empty { max-width:640px; margin:auto; }
+.matters-consultation { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:6%; }
+.matters-consultation>img { display:block; width:100%; height:auto; }
+.matters-caption { margin-top:20px; font-size:13px; }
+.matters-process { margin-top:60px; max-width:800px; }
+.matters-process ol { list-style:decimal; padding-inline-start:22px; line-height:2.5; }
+.matters-theme .store-footer { background:transparent; color:#171717; }
+.matters-theme .store-footer__inner { background:#fff; margin:40px 24px 0; }
+.matters-theme :focus-visible { outline:3px solid #171717; outline-offset:5px; }
+@media(max-width:767px) {
+ .matters-theme { background-size:440px auto; }
+ .matters-nav { gap:8px 18px; }
+ .matters-nav a { font-size:12px; }
+ .matters-page { padding:28px 20px 50px; }
+ .matters-hero,.matters-consultation { grid-template-columns:1fr; gap:36px; }
+ .matters-hero-art { width:70%; margin:auto; transform:none; }
+ .matters-paths { grid-template-columns:1fr; gap:22px; margin-top:44px; }
+ .matters-path { padding:26px; }
+ .matters-path h2 { margin:14px 0; }
+ .matters-products { grid-template-columns:repeat(2,minmax(0,1fr)); gap:30px 20px; }
+ .matters-title { margin-bottom:32px; }
+}
+@media(prefers-reduced-motion:reduce) { .matters-path { transition:none; }.matters-path:hover { transform:none; } }
+
+.matters-wordmark {display:inline-flex; flex-direction:column; color:#171717; text-align:center; line-height:1.1; padding:10px 0;}
+.matters-wordmark strong {font:500 24px Georgia,serif;letter-spacing:.12em;}
+.matters-wordmark>span {font:11px Arial,sans-serif;letter-spacing:.32em;margin-top:3px;}
